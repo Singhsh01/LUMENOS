@@ -1,0 +1,3284 @@
+{
+  "schema": "lumenos.benchmark/1",
+  "version": "0.1.0",
+  "ran_at": "2026-12-27T08:41:57+00:00",
+  "python": "3.12.3",
+  "dataset_sha256": "bfa1cf5ff938340adb8661763cb9021e4b923c0da32036244e6cf7bc0fef936e",
+  "threshold": 0.3,
+  "budget_tokens": 4000,
+  "cases": {
+    "tuning": 15,
+    "held_out": 23
+  },
+  "results": {
+    "everything": {
+      "tuning": {
+        "recall": 1.0,
+        "precision": 0.534,
+        "tokens": 258.2,
+        "ms": 1.34,
+        "f1": 0.693,
+        "mrr": 0.967,
+        "situational": {
+          "recall": 1.0,
+          "precision": 0.226,
+          "f1": 0.369,
+          "correct": 24,
+          "sent": 106,
+          "wanted": 24
+        }
+      },
+      "held_out": {
+        "recall": 1.0,
+        "precision": 0.543,
+        "tokens": 255.957,
+        "ms": 1.219,
+        "f1": 0.697,
+        "mrr": 0.978,
+        "situational": {
+          "recall": 1.0,
+          "precision": 0.236,
+          "f1": 0.382,
+          "correct": 38,
+          "sent": 161,
+          "wanted": 38
+        }
+      },
+      "per_case": [
+        {
+          "prompt": "Orla climbing the spiral stair with a lantern",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "bram",
+            "cave",
+            "market",
+            "old",
+            "pip",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.5
+        },
+        {
+          "prompt": "Pip stealing a biscuit from the breakfast table",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "bram",
+            "cave",
+            "market",
+            "old",
+            "skerry",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.5
+        },
+        {
+          "prompt": "A quiet morning at the fish market",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "bram",
+            "cave",
+            "old",
+            "orla",
+            "pip",
+            "skerry",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.417
+        },
+        {
+          "prompt": "Bram showing how the lamp is polished",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "cave",
+            "market",
+            "old",
+            "orla",
+            "pip",
+            "skerry",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.417
+        },
+        {
+          "prompt": "Inside the humming cave at low tide",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "bram",
+            "market",
+            "old",
+            "orla",
+            "pip",
+            "skerry",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.417
+        },
+        {
+          "prompt": "The waves breaking over the rock during the great storm",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "cave",
+            "market",
+            "old",
+            "orla",
+            "pip",
+            "skerry"
+          ],
+          "recall": 1.0,
+          "precision": 0.5
+        },
+        {
+          "prompt": "The keeper asleep in his chair",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "cave",
+            "market",
+            "old",
+            "orla",
+            "pip",
+            "skerry",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.417
+        },
+        {
+          "prompt": "Orla and Pip looking at basalt pillars",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bram",
+            "market",
+            "old",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.667
+        },
+        {
+          "prompt": "A girl in a yellow oilskin runs along the pier",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bram",
+            "cave",
+            "market",
+            "old",
+            "pip",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.5
+        },
+        {
+          "prompt": "Counters covered in crushed ice and silver fish",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bram",
+            "cave",
+            "old",
+            "orla",
+            "pip",
+            "skerry",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.417
+        },
+        {
+          "prompt": "The round red door seen from the sea",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bram",
+            "cave",
+            "market",
+            "old",
+            "orla",
+            "pip",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.417
+        },
+        {
+          "prompt": "Water pouring down the flooded stair at night",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "cave",
+            "market",
+            "old",
+            "orla",
+            "pip"
+          ],
+          "recall": 1.0,
+          "precision": 0.583
+        },
+        {
+          "prompt": "A gull on a railing",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bram",
+            "cave",
+            "market",
+            "old",
+            "skerry",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.5
+        },
+        {
+          "prompt": "End papers with a pattern of shells and rope",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bram",
+            "cave",
+            "market",
+            "old",
+            "orla",
+            "pip",
+            "skerry",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.333
+        },
+        {
+          "prompt": "The moon jar alone on a shelf",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "kitchen",
+            "mug",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.583
+        },
+        {
+          "prompt": "A mug of tea by the sink in the farm kitchen",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "moon",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.667
+        },
+        {
+          "prompt": "Rows of drying pots on racks",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "kitchen",
+            "moon",
+            "mug",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.583
+        },
+        {
+          "prompt": "Ramen bowl with steam rising",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "kitchen",
+            "moon",
+            "mug",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.583
+        },
+        {
+          "prompt": "Cover image with an empty oak table",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "moon",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.667
+        },
+        {
+          "prompt": "Celadon crackle in close-up",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "kitchen",
+            "mug",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.583
+        },
+        {
+          "prompt": "Breakfast for two, seen from above",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "kitchen",
+            "moon",
+            "mug",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.5
+        },
+        {
+          "prompt": "A potter's wheel at the end of the day",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "kitchen",
+            "moon",
+            "mug",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.583
+        },
+        {
+          "prompt": "Noodles in the deep flared bowl",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "kitchen",
+            "moon",
+            "mug",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.583
+        },
+        {
+          "prompt": "Morning coffee, the handle turned to the left",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "kitchen",
+            "moon",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.583
+        },
+        {
+          "prompt": "A lidded jar beside a stack of bowls",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "kitchen",
+            "mug",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.667
+        },
+        {
+          "prompt": "Limewashed wall with a peg rail",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "moon",
+            "studio",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.667
+        },
+        {
+          "prompt": "Slip dripping from a bucket",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "bowl",
+            "kitchen",
+            "moon",
+            "mug",
+            "winter"
+          ],
+          "recall": 1.0,
+          "precision": 0.583
+        },
+        {
+          "prompt": "Ines repairing an antenna arm outside the station",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "msg",
+            "planet",
+            "toma",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.636
+        },
+        {
+          "prompt": "Toma listening with headphones",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "green",
+            "ines",
+            "planet",
+            "relay",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.545
+        },
+        {
+          "prompt": "Tomatoes growing behind curved glass",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "ines",
+            "msg",
+            "planet",
+            "toma",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.545
+        },
+        {
+          "prompt": "The planet fills the window",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "green",
+            "ines",
+            "msg",
+            "relay",
+            "toma",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.455
+        },
+        {
+          "prompt": "A strip of paper comes out of the receiver",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "green",
+            "ines",
+            "planet",
+            "relay",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.545
+        },
+        {
+          "prompt": "Ines and Toma share beans in the greenhouse arm",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "planet",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.818
+        },
+        {
+          "prompt": "A dim padded corridor, nobody in it",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "ines",
+            "msg",
+            "planet",
+            "toma",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.545
+        },
+        {
+          "prompt": "Close-up of a scarred hand on a switch",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "green",
+            "msg",
+            "planet",
+            "relay",
+            "toma",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.455
+        },
+        {
+          "prompt": "The whole station seen against tan and white bands",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "ines",
+            "msg",
+            "toma",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.636
+        },
+        {
+          "prompt": "Title page with a very large empty sky",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "green",
+            "ines",
+            "msg",
+            "planet",
+            "relay",
+            "toma",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.364
+        },
+        {
+          "prompt": "The youngest operator falls asleep on duty",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "green",
+            "ines",
+            "planet",
+            "relay",
+            "tone"
+          ],
+          "recall": 1.0,
+          "precision": 0.545
+        }
+      ]
+    },
+    "keyword": {
+      "tuning": {
+        "recall": 0.227,
+        "precision": 0.878,
+        "tokens": 41.533,
+        "ms": 0.753,
+        "f1": 0.343,
+        "mrr": 0.967,
+        "situational": {
+          "recall": 0.792,
+          "precision": 0.792,
+          "f1": 0.792,
+          "correct": 19,
+          "sent": 24,
+          "wanted": 24
+        }
+      },
+      "held_out": {
+        "recall": 0.196,
+        "precision": 0.957,
+        "tokens": 30.13,
+        "ms": 0.712,
+        "f1": 0.32,
+        "mrr": 0.957,
+        "situational": {
+          "recall": 0.658,
+          "precision": 0.962,
+          "f1": 0.781,
+          "correct": 25,
+          "sent": 26,
+          "wanted": 38
+        }
+      },
+      "per_case": [
+        {
+          "prompt": "Orla climbing the spiral stair with a lantern",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "pip",
+            "storm"
+          ],
+          "recall": 0.333,
+          "precision": 0.5
+        },
+        {
+          "prompt": "Pip stealing a biscuit from the breakfast table",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "orla",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A quiet morning at the fish market",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Bram showing how the lamp is polished",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "storm"
+          ],
+          "recall": 0.4,
+          "precision": 0.667
+        },
+        {
+          "prompt": "Inside the humming cave at low tide",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "skerry"
+          ],
+          "recall": 0.2,
+          "precision": 0.5
+        },
+        {
+          "prompt": "The waves breaking over the rock during the great storm",
+          "split": "tuning",
+          "missed": [
+            "bram",
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The keeper asleep in his chair",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Orla and Pip looking at basalt pillars",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.375,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A girl in a yellow oilskin runs along the pier",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Counters covered in crushed ice and silver fish",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The round red door seen from the sea",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Water pouring down the flooded stair at night",
+          "split": "held_out",
+          "missed": [
+            "bram",
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A gull on a railing",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "orla",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "End papers with a pattern of shells and rope",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The moon jar alone on a shelf",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A mug of tea by the sink in the farm kitchen",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.125,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Rows of drying pots on racks",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ramen bowl with steam rising",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Cover image with an empty oak table",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "colours",
+            "format",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Celadon crackle in close-up",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.286,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Breakfast for two, seen from above",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [
+            "studio"
+          ],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "A potter's wheel at the end of the day",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Noodles in the deep flared bowl",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Morning coffee, the handle turned to the left",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.286,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A lidded jar beside a stack of bowls",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Limewashed wall with a peg rail",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.125,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Slip dripping from a bucket",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ines repairing an antenna arm outside the station",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.429,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Toma listening with headphones",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Tomatoes growing behind curved glass",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "relay",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "toma"
+          ],
+          "recall": 0.167,
+          "precision": 0.5
+        },
+        {
+          "prompt": "The planet fills the window",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A strip of paper comes out of the receiver",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style",
+            "toma"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ines and Toma share beans in the greenhouse arm",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "msg",
+            "relay",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A dim padded corridor, nobody in it",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "green",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Close-up of a scarred hand on a switch",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The whole station seen against tan and white bands",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "green",
+            "relay",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Title page with a very large empty sky",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The youngest operator falls asleep on duty",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "msg",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        }
+      ]
+    },
+    "subword": {
+      "tuning": {
+        "recall": 0.129,
+        "precision": 0.7,
+        "tokens": 20.267,
+        "ms": 0.726,
+        "f1": 0.214,
+        "mrr": 0.733,
+        "situational": {
+          "recall": 0.458,
+          "precision": 0.917,
+          "f1": 0.611,
+          "correct": 11,
+          "sent": 12,
+          "wanted": 24
+        }
+      },
+      "held_out": {
+        "recall": 0.082,
+        "precision": 0.478,
+        "tokens": 13.043,
+        "ms": 0.703,
+        "f1": 0.138,
+        "mrr": 0.478,
+        "situational": {
+          "recall": 0.316,
+          "precision": 1.0,
+          "f1": 0.48,
+          "correct": 12,
+          "sent": 12,
+          "wanted": 38
+        }
+      },
+      "per_case": [
+        {
+          "prompt": "Orla climbing the spiral stair with a lantern",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "orla",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "Pip stealing a biscuit from the breakfast table",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "orla",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A quiet morning at the fish market",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Bram showing how the lamp is polished",
+          "split": "tuning",
+          "missed": [
+            "bram",
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "Inside the humming cave at low tide",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The waves breaking over the rock during the great storm",
+          "split": "tuning",
+          "missed": [
+            "bram",
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The keeper asleep in his chair",
+          "split": "held_out",
+          "missed": [
+            "bram",
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "Orla and Pip looking at basalt pillars",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "cave",
+            "orla",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.125,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A girl in a yellow oilskin runs along the pier",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Counters covered in crushed ice and silver fish",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The round red door seen from the sea",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "Water pouring down the flooded stair at night",
+          "split": "held_out",
+          "missed": [
+            "bram",
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A gull on a railing",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "orla",
+            "palette",
+            "pip",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "End papers with a pattern of shells and rope",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "The moon jar alone on a shelf",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A mug of tea by the sink in the farm kitchen",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.125,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Rows of drying pots on racks",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ramen bowl with steam rising",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Cover image with an empty oak table",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "kitchen",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "Celadon crackle in close-up",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.286,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Breakfast for two, seen from above",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "A potter's wheel at the end of the day",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Noodles in the deep flared bowl",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Morning coffee, the handle turned to the left",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "A lidded jar beside a stack of bowls",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Limewashed wall with a peg rail",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "kitchen",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "Slip dripping from a bucket",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ines repairing an antenna arm outside the station",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "green",
+            "ines",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Toma listening with headphones",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "msg",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Tomatoes growing behind curved glass",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "relay",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "toma"
+          ],
+          "recall": 0.167,
+          "precision": 0.5
+        },
+        {
+          "prompt": "The planet fills the window",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "planet",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "A strip of paper comes out of the receiver",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "msg",
+            "rules",
+            "style",
+            "toma"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "Ines and Toma share beans in the greenhouse arm",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "ines",
+            "msg",
+            "relay",
+            "rules",
+            "style",
+            "toma"
+          ],
+          "extra": [],
+          "recall": 0.111,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A dim padded corridor, nobody in it",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "green",
+            "relay",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "Close-up of a scarred hand on a switch",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "ines",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "The whole station seen against tan and white bands",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "green",
+            "planet",
+            "relay",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "Title page with a very large empty sky",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "The youngest operator falls asleep on duty",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "msg",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        }
+      ]
+    },
+    "hybrid": {
+      "tuning": {
+        "recall": 0.215,
+        "precision": 0.911,
+        "tokens": 38.533,
+        "ms": 0.785,
+        "f1": 0.332,
+        "mrr": 0.967,
+        "situational": {
+          "recall": 0.75,
+          "precision": 0.818,
+          "f1": 0.783,
+          "correct": 18,
+          "sent": 22,
+          "wanted": 24
+        }
+      },
+      "held_out": {
+        "recall": 0.191,
+        "precision": 0.957,
+        "tokens": 29.174,
+        "ms": 0.756,
+        "f1": 0.314,
+        "mrr": 0.957,
+        "situational": {
+          "recall": 0.632,
+          "precision": 0.96,
+          "f1": 0.762,
+          "correct": 24,
+          "sent": 25,
+          "wanted": 38
+        }
+      },
+      "per_case": [
+        {
+          "prompt": "Orla climbing the spiral stair with a lantern",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "pip",
+            "storm"
+          ],
+          "recall": 0.333,
+          "precision": 0.5
+        },
+        {
+          "prompt": "Pip stealing a biscuit from the breakfast table",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "orla",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A quiet morning at the fish market",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Bram showing how the lamp is polished",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "storm"
+          ],
+          "recall": 0.4,
+          "precision": 0.667
+        },
+        {
+          "prompt": "Inside the humming cave at low tide",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The waves breaking over the rock during the great storm",
+          "split": "tuning",
+          "missed": [
+            "bram",
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The keeper asleep in his chair",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Orla and Pip looking at basalt pillars",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.375,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A girl in a yellow oilskin runs along the pier",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Counters covered in crushed ice and silver fish",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The round red door seen from the sea",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Water pouring down the flooded stair at night",
+          "split": "held_out",
+          "missed": [
+            "bram",
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A gull on a railing",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "orla",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "End papers with a pattern of shells and rope",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The moon jar alone on a shelf",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A mug of tea by the sink in the farm kitchen",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.125,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Rows of drying pots on racks",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ramen bowl with steam rising",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Cover image with an empty oak table",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "colours",
+            "format",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Celadon crackle in close-up",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.286,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Breakfast for two, seen from above",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [
+            "studio"
+          ],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "A potter's wheel at the end of the day",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Noodles in the deep flared bowl",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Morning coffee, the handle turned to the left",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.286,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A lidded jar beside a stack of bowls",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Limewashed wall with a peg rail",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "mug",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.125,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Slip dripping from a bucket",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ines repairing an antenna arm outside the station",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.429,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Toma listening with headphones",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "msg",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Tomatoes growing behind curved glass",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "relay",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "toma"
+          ],
+          "recall": 0.167,
+          "precision": 0.5
+        },
+        {
+          "prompt": "The planet fills the window",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A strip of paper comes out of the receiver",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style",
+            "toma"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ines and Toma share beans in the greenhouse arm",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "msg",
+            "relay",
+            "rules",
+            "style",
+            "toma"
+          ],
+          "extra": [],
+          "recall": 0.222,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A dim padded corridor, nobody in it",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "green",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Close-up of a scarred hand on a switch",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The whole station seen against tan and white bands",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "green",
+            "relay",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Title page with a very large empty sky",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The youngest operator falls asleep on duty",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "msg",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.167,
+          "precision": 1.0
+        }
+      ]
+    },
+    "graph": {
+      "tuning": {
+        "recall": 0.277,
+        "precision": 0.922,
+        "tokens": 48.2,
+        "ms": 1.168,
+        "f1": 0.409,
+        "mrr": 1.0,
+        "situational": {
+          "recall": 1.0,
+          "precision": 0.857,
+          "f1": 0.923,
+          "correct": 24,
+          "sent": 28,
+          "wanted": 24
+        }
+      },
+      "held_out": {
+        "recall": 0.259,
+        "precision": 0.884,
+        "tokens": 45.217,
+        "ms": 1.095,
+        "f1": 0.389,
+        "mrr": 0.957,
+        "situational": {
+          "recall": 0.921,
+          "precision": 0.875,
+          "f1": 0.897,
+          "correct": 35,
+          "sent": 40,
+          "wanted": 38
+        }
+      },
+      "per_case": [
+        {
+          "prompt": "Orla climbing the spiral stair with a lantern",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "pip",
+            "storm"
+          ],
+          "recall": 0.333,
+          "precision": 0.5
+        },
+        {
+          "prompt": "Pip stealing a biscuit from the breakfast table",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A quiet morning at the fish market",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Bram showing how the lamp is polished",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "storm"
+          ],
+          "recall": 0.4,
+          "precision": 0.667
+        },
+        {
+          "prompt": "Inside the humming cave at low tide",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The waves breaking over the rock during the great storm",
+          "split": "tuning",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The keeper asleep in his chair",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "storm"
+          ],
+          "recall": 0.2,
+          "precision": 0.5
+        },
+        {
+          "prompt": "Orla and Pip looking at basalt pillars",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A girl in a yellow oilskin runs along the pier",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "pip"
+          ],
+          "recall": 0.333,
+          "precision": 0.667
+        },
+        {
+          "prompt": "Counters covered in crushed ice and silver fish",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The round red door seen from the sea",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "orla"
+          ],
+          "recall": 0.2,
+          "precision": 0.5
+        },
+        {
+          "prompt": "Water pouring down the flooded stair at night",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "skerry",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.286,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A gull on a railing",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        },
+        {
+          "prompt": "End papers with a pattern of shells and rope",
+          "split": "held_out",
+          "missed": [
+            "brief",
+            "palette",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The moon jar alone on a shelf",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A mug of tea by the sink in the farm kitchen",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Rows of drying pots on racks",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ramen bowl with steam rising",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Cover image with an empty oak table",
+          "split": "tuning",
+          "missed": [
+            "brand",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.375,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Celadon crackle in close-up",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.286,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Breakfast for two, seen from above",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [
+            "studio"
+          ],
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "prompt": "A potter's wheel at the end of the day",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Noodles in the deep flared bowl",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Morning coffee, the handle turned to the left",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "light",
+            "rules"
+          ],
+          "extra": [
+            "kitchen"
+          ],
+          "recall": 0.286,
+          "precision": 0.667
+        },
+        {
+          "prompt": "A lidded jar beside a stack of bowls",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Limewashed wall with a peg rail",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Slip dripping from a bucket",
+          "split": "held_out",
+          "missed": [
+            "brand",
+            "brief",
+            "colours",
+            "format",
+            "light",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ines repairing an antenna arm outside the station",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.429,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Toma listening with headphones",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Tomatoes growing behind curved glass",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [
+            "toma"
+          ],
+          "recall": 0.333,
+          "precision": 0.667
+        },
+        {
+          "prompt": "The planet fills the window",
+          "split": "tuning",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A strip of paper comes out of the receiver",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ines and Toma share beans in the greenhouse arm",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.556,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A dim padded corridor, nobody in it",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Close-up of a scarred hand on a switch",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.2,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The whole station seen against tan and white bands",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "green",
+            "relay",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.143,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Title page with a very large empty sky",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules"
+          ],
+          "extra": [],
+          "recall": 0.25,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The youngest operator falls asleep on duty",
+          "split": "held_out",
+          "missed": [
+            "aud",
+            "brief",
+            "rules",
+            "style"
+          ],
+          "extra": [],
+          "recall": 0.333,
+          "precision": 1.0
+        }
+      ]
+    },
+    "task": {
+      "tuning": {
+        "recall": 1.0,
+        "precision": 0.963,
+        "tokens": 139.333,
+        "ms": 1.314,
+        "f1": 0.979,
+        "mrr": 1.0,
+        "situational": {
+          "recall": 1.0,
+          "precision": 0.857,
+          "f1": 0.923,
+          "correct": 24,
+          "sent": 28,
+          "wanted": 24
+        }
+      },
+      "held_out": {
+        "recall": 0.981,
+        "precision": 0.968,
+        "tokens": 135.87,
+        "ms": 1.274,
+        "f1": 0.972,
+        "mrr": 0.978,
+        "situational": {
+          "recall": 0.921,
+          "precision": 0.875,
+          "f1": 0.897,
+          "correct": 35,
+          "sent": 40,
+          "wanted": 38
+        }
+      },
+      "per_case": [
+        {
+          "prompt": "Orla climbing the spiral stair with a lantern",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "pip",
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.75
+        },
+        {
+          "prompt": "Pip stealing a biscuit from the breakfast table",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A quiet morning at the fish market",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Bram showing how the lamp is polished",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.833
+        },
+        {
+          "prompt": "Inside the humming cave at low tide",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The waves breaking over the rock during the great storm",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The keeper asleep in his chair",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "storm"
+          ],
+          "recall": 1.0,
+          "precision": 0.833
+        },
+        {
+          "prompt": "Orla and Pip looking at basalt pillars",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A girl in a yellow oilskin runs along the pier",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "pip"
+          ],
+          "recall": 1.0,
+          "precision": 0.857
+        },
+        {
+          "prompt": "Counters covered in crushed ice and silver fish",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The round red door seen from the sea",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "orla"
+          ],
+          "recall": 1.0,
+          "precision": 0.833
+        },
+        {
+          "prompt": "Water pouring down the flooded stair at night",
+          "split": "held_out",
+          "missed": [
+            "skerry"
+          ],
+          "extra": [],
+          "recall": 0.857,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A gull on a railing",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "End papers with a pattern of shells and rope",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The moon jar alone on a shelf",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A mug of tea by the sink in the farm kitchen",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Rows of drying pots on racks",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ramen bowl with steam rising",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Cover image with an empty oak table",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Celadon crackle in close-up",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Breakfast for two, seen from above",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "studio"
+          ],
+          "recall": 1.0,
+          "precision": 0.857
+        },
+        {
+          "prompt": "A potter's wheel at the end of the day",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Noodles in the deep flared bowl",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Morning coffee, the handle turned to the left",
+          "split": "held_out",
+          "missed": [],
+          "extra": [
+            "kitchen"
+          ],
+          "recall": 1.0,
+          "precision": 0.875
+        },
+        {
+          "prompt": "A lidded jar beside a stack of bowls",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Limewashed wall with a peg rail",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Slip dripping from a bucket",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ines repairing an antenna arm outside the station",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Toma listening with headphones",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Tomatoes growing behind curved glass",
+          "split": "tuning",
+          "missed": [],
+          "extra": [
+            "toma"
+          ],
+          "recall": 1.0,
+          "precision": 0.857
+        },
+        {
+          "prompt": "The planet fills the window",
+          "split": "tuning",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A strip of paper comes out of the receiver",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Ines and Toma share beans in the greenhouse arm",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "A dim padded corridor, nobody in it",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Close-up of a scarred hand on a switch",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The whole station seen against tan and white bands",
+          "split": "held_out",
+          "missed": [
+            "green",
+            "relay"
+          ],
+          "extra": [],
+          "recall": 0.714,
+          "precision": 1.0
+        },
+        {
+          "prompt": "Title page with a very large empty sky",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "prompt": "The youngest operator falls asleep on duty",
+          "split": "held_out",
+          "missed": [],
+          "extra": [],
+          "recall": 1.0,
+          "precision": 1.0
+        }
+      ]
+    }
+  },
+  "measures": "Selection of context items against hand labels. Not image quality, not user preference."
+}

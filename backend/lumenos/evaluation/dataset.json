@@ -1,0 +1,705 @@
+{
+ "schema": "lumenos.dataset/1",
+ "about": "Original projects and prompts written for this benchmark. Labels: standing context plus every situational item an art director would want at hand.",
+ "projects": [
+  {
+   "name": "Tidewater, a picture book",
+   "items": [
+    {
+     "id": "brief",
+     "kind": "brief",
+     "title": "Tidewater",
+     "body": "A picture book for ages five to eight about a lighthouse keeper's apprentice who learns to read the sea."
+    },
+    {
+     "id": "style",
+     "kind": "style",
+     "title": "Illustration style",
+     "body": "Gouache on rough paper with visible brush marks. Flat shapes, no outlines."
+    },
+    {
+     "id": "palette",
+     "kind": "palette",
+     "title": "Book palette",
+     "body": "Slate blue, oat, kelp green, with vermilion only for the lamp."
+    },
+    {
+     "id": "rules",
+     "kind": "constraint",
+     "title": "Page rules",
+     "body": "No text in the picture. Never show sharp teeth or injuries."
+    },
+    {
+     "id": "orla",
+     "kind": "character",
+     "title": "Orla",
+     "body": "Orla is nine, small, freckled, with a yellow oilskin and boots one size too big. She lives at [[Skerry Light]]."
+    },
+    {
+     "id": "bram",
+     "kind": "character",
+     "title": "Bram",
+     "body": "Bram is the old keeper: tall, stooped, white beard, knitted navy jumper, a pipe he never lights."
+    },
+    {
+     "id": "pip",
+     "kind": "character",
+     "title": "Pip",
+     "body": "Pip is a one-legged gull who steals biscuits. Usually near [[Orla]]."
+    },
+    {
+     "id": "skerry",
+     "kind": "world",
+     "title": "Skerry Light",
+     "body": "A squat white lighthouse on black rock, with a round red door and a spiral stair inside."
+    },
+    {
+     "id": "market",
+     "kind": "world",
+     "title": "Fish market",
+     "body": "A covered harbour market with slate counters, crushed ice and hanging scales."
+    },
+    {
+     "id": "cave",
+     "kind": "world",
+     "title": "Humming cave",
+     "body": "A sea cave with green light and pillars of basalt. The wind makes it hum."
+    },
+    {
+     "id": "storm",
+     "kind": "scene",
+     "title": "The great storm",
+     "body": "The lamp fails during a night storm and the stair floods. [[Bram]] is ill in bed."
+    },
+    {
+     "id": "old",
+     "kind": "note",
+     "title": "Dropped idea",
+     "body": "An early draft had a submarine and a pirate captain. It was cut."
+    }
+   ],
+   "cases": [
+    {
+     "split": "tuning",
+     "prompt": "Orla climbing the spiral stair with a lantern",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "orla",
+      "skerry"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "Pip stealing a biscuit from the breakfast table",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "pip",
+      "orla"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "A quiet morning at the fish market",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "market"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "Bram showing how the lamp is polished",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "bram"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "Inside the humming cave at low tide",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "cave"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "The waves breaking over the rock during the great storm",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "storm",
+      "bram"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "The keeper asleep in his chair",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "bram"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Orla and Pip looking at basalt pillars",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "orla",
+      "pip",
+      "cave",
+      "skerry"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "A girl in a yellow oilskin runs along the pier",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "orla",
+      "skerry"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Counters covered in crushed ice and silver fish",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "market"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "The round red door seen from the sea",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "skerry"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Water pouring down the flooded stair at night",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "storm",
+      "bram",
+      "skerry"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "A gull on a railing",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules",
+      "pip",
+      "orla"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "End papers with a pattern of shells and rope",
+     "relevant": [
+      "brief",
+      "style",
+      "palette",
+      "rules"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kiln & Co, tableware",
+   "items": [
+    {
+     "id": "brief",
+     "kind": "brief",
+     "title": "Spring catalogue",
+     "body": "Catalogue for hand-thrown stoneware. Each image sells one piece or one table."
+    },
+    {
+     "id": "brand",
+     "kind": "brand",
+     "title": "Kiln & Co",
+     "body": "Honest, slow, domestic. Always show a trace of use: a crumb, a ring of tea."
+    },
+    {
+     "id": "light",
+     "kind": "style",
+     "title": "Light",
+     "body": "North window light, soft and low, with long shadows to the right."
+    },
+    {
+     "id": "colours",
+     "kind": "palette",
+     "title": "Glazes",
+     "body": "Ash white, iron brown, celadon. Avoid pure black."
+    },
+    {
+     "id": "rules",
+     "kind": "constraint",
+     "title": "Shoot rules",
+     "body": "No hands or faces. No cutlery made of gold."
+    },
+    {
+     "id": "format",
+     "kind": "technical",
+     "title": "Print format",
+     "body": "Portrait pages with a wide outer margin on the left."
+    },
+    {
+     "id": "moon",
+     "kind": "reference",
+     "title": "Moon jar",
+     "body": "A round lidded jar, 28 cm, celadon with fine crackle. The lid sits slightly proud."
+    },
+    {
+     "id": "mug",
+     "kind": "reference",
+     "title": "Everyday mug",
+     "body": "A straight-sided mug, 300 ml, ash white, with a thumb rest on the handle."
+    },
+    {
+     "id": "bowl",
+     "kind": "reference",
+     "title": "Ramen bowl",
+     "body": "A deep flared bowl, 21 cm, iron brown outside and ash white inside."
+    },
+    {
+     "id": "kitchen",
+     "kind": "world",
+     "title": "Farm kitchen",
+     "body": "A limewashed kitchen with an oak table, a stone sink and a south door. [[Everyday mug]] hangs here."
+    },
+    {
+     "id": "studio",
+     "kind": "world",
+     "title": "Throwing room",
+     "body": "The potter's workshop: two wheels, slip buckets, drying racks, clay dust on everything."
+    },
+    {
+     "id": "winter",
+     "kind": "note",
+     "title": "Winter issue",
+     "body": "The winter catalogue used pine branches and candles. Do not repeat it."
+    }
+   ],
+   "cases": [
+    {
+     "split": "tuning",
+     "prompt": "The moon jar alone on a shelf",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "moon"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "A mug of tea by the sink in the farm kitchen",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "mug",
+      "kitchen"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "Rows of drying pots on racks",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "studio"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "Ramen bowl with steam rising",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "bowl"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "Cover image with an empty oak table",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "kitchen",
+      "mug"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Celadon crackle in close-up",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "moon"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Breakfast for two, seen from above",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "A potter's wheel at the end of the day",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "studio"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Noodles in the deep flared bowl",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "bowl"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Morning coffee, the handle turned to the left",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "mug"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "A lidded jar beside a stack of bowls",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "moon",
+      "bowl"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Limewashed wall with a peg rail",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "kitchen",
+      "mug"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Slip dripping from a bucket",
+     "relevant": [
+      "brief",
+      "brand",
+      "light",
+      "colours",
+      "rules",
+      "format",
+      "studio"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Longwave, a graphic novel",
+   "items": [
+    {
+     "id": "brief",
+     "kind": "brief",
+     "title": "Longwave",
+     "body": "A slow science-fiction story about a relay station whose crew receive messages from their own future."
+    },
+    {
+     "id": "style",
+     "kind": "style",
+     "title": "Line and tone",
+     "body": "Ink line with two-tone wash. Heavy blacks, large empty areas."
+    },
+    {
+     "id": "aud",
+     "kind": "audience",
+     "title": "Readers",
+     "body": "Adults who read literary comics. Trust them with silence."
+    },
+    {
+     "id": "rules",
+     "kind": "constraint",
+     "title": "Panel rules",
+     "body": "Avoid explosions and laser weapons. No lens flare."
+    },
+    {
+     "id": "ines",
+     "kind": "character",
+     "title": "Ines Aubert",
+     "body": "Station engineer, forties, shaved head, burn scar on her left hand, grey overalls."
+    },
+    {
+     "id": "toma",
+     "kind": "character",
+     "title": "Toma",
+     "body": "The youngest operator. Round glasses, too-long sleeves, always holding headphones."
+    },
+    {
+     "id": "relay",
+     "kind": "world",
+     "title": "Relay Nine",
+     "body": "A station shaped like a comb: one long spine and nine antenna arms. Dim, padded corridors."
+    },
+    {
+     "id": "green",
+     "kind": "world",
+     "title": "Greenhouse arm",
+     "body": "The only bright place: beans, tomatoes, condensation on curved glass. Part of [[Relay Nine]]."
+    },
+    {
+     "id": "planet",
+     "kind": "world",
+     "title": "Ochre",
+     "body": "The planet below, banded tan and white, always in half shadow."
+    },
+    {
+     "id": "msg",
+     "kind": "scene",
+     "title": "First message",
+     "body": "The receiver prints a message in [[Toma]]'s own handwriting."
+    },
+    {
+     "id": "tone",
+     "kind": "note",
+     "title": "Reference films",
+     "body": "Notes on slow cinema: long takes, still camera."
+    }
+   ],
+   "cases": [
+    {
+     "split": "tuning",
+     "prompt": "Ines repairing an antenna arm outside the station",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "ines",
+      "relay",
+      "green"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "Toma listening with headphones",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "toma",
+      "msg"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "Tomatoes growing behind curved glass",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "green",
+      "relay"
+     ]
+    },
+    {
+     "split": "tuning",
+     "prompt": "The planet fills the window",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "planet"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "A strip of paper comes out of the receiver",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "msg",
+      "toma"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Ines and Toma share beans in the greenhouse arm",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "ines",
+      "toma",
+      "green",
+      "relay",
+      "msg"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "A dim padded corridor, nobody in it",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "relay",
+      "green"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Close-up of a scarred hand on a switch",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "ines"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "The whole station seen against tan and white bands",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "planet",
+      "relay",
+      "green"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "Title page with a very large empty sky",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules"
+     ]
+    },
+    {
+     "split": "held_out",
+     "prompt": "The youngest operator falls asleep on duty",
+     "relevant": [
+      "brief",
+      "style",
+      "aud",
+      "rules",
+      "toma",
+      "msg"
+     ]
+    }
+   ]
+  }
+ ]
+}

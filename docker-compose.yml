@@ -1,0 +1,50 @@
+# Full profile: Postgres and a separate worker. For a laptop, `make dev` with SQLite is lighter.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: lumenos
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: lumenos
+    volumes: [db:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lumenos"]
+      interval: 5s
+      retries: 10
+
+  api: &backend
+    build: backend
+    command: sh -c "lumenos migrate && lumenos serve --host 0.0.0.0"
+    environment: &env
+      LUMENOS_DATABASE_URL: postgresql+psycopg://lumenos:${POSTGRES_PASSWORD}@db:5432/lumenos
+      LUMENOS_DATA_DIR: /data
+      LUMENOS_SECRET_KEY: ${LUMENOS_SECRET_KEY:?set LUMENOS_SECRET_KEY in .env}
+      LUMENOS_WEB_ORIGIN: ${LUMENOS_WEB_ORIGIN:-http://localhost:3100}
+      LUMENOS_COOKIE_SECURE: ${LUMENOS_COOKIE_SECURE:-false}
+      LUMENOS_EMBEDDED_WORKER: "false"
+      LUMENOS_ENABLE_FIXTURES: ${LUMENOS_ENABLE_FIXTURES:-false}
+    volumes: [data:/data]
+    depends_on:
+      db: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8400/api/health')"]
+      interval: 10s
+      retries: 6
+
+  worker:
+    <<: *backend
+    command: lumenos worker
+    healthcheck: { disable: true }
+    depends_on:
+      api: { condition: service_healthy }
+
+  web:
+    build: frontend
+    environment: { LUMENOS_BACKEND_URL: "http://api:8400" }
+    ports: ["127.0.0.1:3100:3100"]
+    depends_on:
+      api: { condition: service_healthy }
+
+volumes:
+  db:
+  data:

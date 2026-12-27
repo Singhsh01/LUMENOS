@@ -1,0 +1,128 @@
+{
+  "prompt": "Mira beside the car, soft rain on the glass roof",
+  "final_prompt": "Mira beside the car, soft rain on the glass roof\n\nProject context to respect:\n- Creative brief: Launch campaign for Aria One, a small electric city car. Show it as calm architecture, not as speed. Images run on station billboards and in a printed booklet.\n- Brand: Quiet, precise, slightly austere. The car is always the only machine in the frame. Never show logos, number plates or lettering.\n- Visual style: Photographic, medium format, long lens. Soft directional light with deep, clean shadows. Matte surfaces.\n- Colour palette: Bone white bodywork, warm grey concrete, one amber accent light. Avoid blue neon.\n- Technical: Leave clean space in the upper third for a headline. Keep the car fully inside the frame.\n- Rules: No people other than Mira. No motion blur.\n- Character (Mira): Mira is an architect in her fifties with cropped silver hair and a long charcoal wool coat. She looks at the building, never at the camera. She works in The Foundry.\n- World (The Foundry): A converted casting hall: board-marked concrete, a sawtooth glass roof, polished floor with drains. Light falls from the north side.",
+  "tokens": {
+    "prompt": 12,
+    "context": 257,
+    "final": 278,
+    "available": 280
+  },
+  "included": [
+    {
+      "kind": "brand",
+      "title": "Halden Motors",
+      "why": [
+        "pinned by you",
+        "shares terms: car",
+        "applies to the whole project"
+      ],
+      "text": "Quiet, precise, slightly austere. The car is always the only machine in the frame. Never show logos, number plates or lettering.",
+      "pinned": true,
+      "tokens": 36
+    },
+    {
+      "kind": "constraint",
+      "title": "House rules",
+      "why": [
+        "shares terms: mira, rain",
+        "applies to the whole project"
+      ],
+      "text": "No people other than Mira. No motion blur.",
+      "pinned": false,
+      "tokens": 14
+    },
+    {
+      "kind": "character",
+      "title": "Mira",
+      "why": [
+        "named in the prompt",
+        "shares terms: mira"
+      ],
+      "text": "Mira is an architect in her fifties with cropped silver hair and a long charcoal wool coat. She looks at the building, never at the camera. She works in [[The Foundry]].",
+      "pinned": false,
+      "tokens": 44
+    },
+    {
+      "kind": "world",
+      "title": "The Foundry",
+      "why": [
+        "shares terms: glass, roof"
+      ],
+      "text": "A converted casting hall: board-marked concrete, a sawtooth glass roof, polished floor with drains. Light falls from the north side.",
+      "pinned": false,
+      "tokens": 37
+    },
+    {
+      "kind": "style",
+      "title": "Photographic language",
+      "why": [
+        "shares terms: soft",
+        "applies to the whole project"
+      ],
+      "text": "Photographic, medium format, long lens. Soft directional light with deep, clean shadows. Matte surfaces.",
+      "pinned": false,
+      "tokens": 32
+    },
+    {
+      "kind": "technical",
+      "title": "Delivery",
+      "why": [
+        "shares terms: car",
+        "applies to the whole project"
+      ],
+      "text": "Leave clean space in the upper third for a headline. Keep the car fully inside the frame.",
+      "pinned": false,
+      "tokens": 25
+    },
+    {
+      "kind": "brief",
+      "title": "Campaign brief",
+      "why": [
+        "shares terms: car",
+        "applies to the whole project"
+      ],
+      "text": "Launch campaign for Aria One, a small electric city car. Show it as calm architecture, not as speed. Images run on station billboards and in a printed booklet.",
+      "pinned": false,
+      "tokens": 44
+    },
+    {
+      "kind": "palette",
+      "title": "Campaign colours",
+      "why": [
+        "applies to the whole project"
+      ],
+      "text": "Bone white bodywork, warm grey concrete, one amber accent light. Avoid blue neon.",
+      "pinned": false,
+      "tokens": 25
+    }
+  ],
+  "excluded": [
+    {
+      "kind": "world",
+      "title": "Harbour terrace",
+      "why": [],
+      "detail": "Relevance 0.05 is below 0.30.",
+      "pinned": false
+    },
+    {
+      "kind": "note",
+      "title": "Abandoned route",
+      "why": [],
+      "detail": "Relevance 0.00 is below 0.30.",
+      "pinned": false
+    }
+  ],
+  "conflicts": [
+    {
+      "about": "rain",
+      "left": "7",
+      "left_text": "No rain or wet streets.",
+      "right": "prompt",
+      "right_text": "Mira beside the car, soft rain on the glass roof",
+      "resolution": "prompt_wins",
+      "winner": "prompt",
+      "left_title": "House rules",
+      "right_title": "Your prompt"
+    }
+  ]
+}

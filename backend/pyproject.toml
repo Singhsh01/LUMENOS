@@ -1,0 +1,52 @@
+[project]
+name = "lumenos"
+version = "0.1.0"
+description = "Creative Intelligence Operating System: context, memory, routing and provenance for generative media"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn>=0.30",
+  "sqlalchemy>=2.0",
+  "alembic>=1.13",
+  "psycopg[binary]>=3.2",
+  "pydantic>=2.7",
+  "pydantic-settings>=2.3",
+  "httpx>=0.27",
+  "pillow>=11",
+  "numpy>=1.26",
+  "cryptography>=43",
+  "python-multipart>=0.0.12",
+  "typer>=0.15",
+  "mcp>=1.12,<2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "respx>=0.21", "ruff>=0.6"]
+
+[project.scripts]
+lumenos = "lumenos.cli:main"
+lumenos-mcp = "lumenos.mcp_server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["lumenos*"]
+
+[tool.setuptools.package-data]
+lumenos = ["evaluation/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"migrations/versions/*" = ["ALL"]

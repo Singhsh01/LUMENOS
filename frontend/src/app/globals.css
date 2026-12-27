@@ -1,0 +1,57 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/spline-sans-mono/wght.css';
+
+@theme {
+  --color-ink: #0e1013;
+  --color-panel: #16191d;
+  --color-raised: #1f2328;
+  --color-line: #31363d;
+  --color-bone: #ede8df;
+  --color-ash: #aeaca4;
+  /* Amber is what a person said. Ice is what the system assembled. */
+  --color-amber: #e9a55f;
+  --color-ice: #a3cdec;
+  --color-alert: #f0907e;
+  --font-sans: 'Archivo Variable', system-ui, sans-serif;
+  --font-mono: 'Spline Sans Mono Variable', ui-monospace, monospace;
+  --radius-sm: 3px;
+  --radius-md: 5px;
+}
+
+@layer base {
+  html { background: var(--color-ink); color: var(--color-bone); color-scheme: dark; }
+  body { font-family: var(--font-sans); font-size: 15px; line-height: 1.5; }
+  button:not(:disabled), select:not(:disabled), summary { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-amber); outline-offset: 2px; }
+  ::selection { background: var(--color-amber); color: var(--color-ink); }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+}
+
+@layer components {
+  .wide { font-stretch: 118%; }
+  .field {
+    width: 100%; border: 1px solid var(--color-line); background: var(--color-ink); border-radius: var(--radius-md);
+    padding: 0.5rem 0.65rem; color: var(--color-bone);
+  }
+  .field::placeholder { color: #85867f; }
+  .field:hover { border-color: #4a5159; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; white-space: nowrap;
+    border: 1px solid var(--color-line); border-radius: var(--radius-md); padding: 0.45rem 0.85rem; font-weight: 500;
+    transition: background 120ms, border-color 120ms;
+  }
+  .btn:hover:not(:disabled) { background: var(--color-raised); border-color: #4a5159; }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-main { background: var(--color-amber); border-color: var(--color-amber); color: #17120c; font-weight: 600; }
+  .btn-main:hover:not(:disabled) { background: #f5b879; border-color: #f5b879; }
+  .btn-quiet { border-color: transparent; padding-inline: 0.55rem; color: var(--color-ash); }
+  .btn-quiet:hover:not(:disabled) { color: var(--color-bone); }
+  .swing { animation: swing 2.6s ease-in-out infinite alternate; }
+}
+
+@keyframes swing { from { transform: rotate(9deg); } to { transform: rotate(-9deg); } }
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation: none !important; transition: none !important; }
+}
